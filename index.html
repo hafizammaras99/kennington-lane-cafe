@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kennington Lane Cafe | Boutique Coffee & Brunch London</title>
+    <!-- Fonts & Icons -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Professional Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">KENNINGTON<span>LANE</span></a>
+            
+            <!-- Desktop Menu -->
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#about">Our Story</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="#reserve" class="nav-btn">Book a Table</a></li>
+            </ul>
+
+            <!-- Mobile Menu Toggle -->
+            <div class="menu-toggle" id="mobile-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="home" class="hero">
+        <div class="hero-overlay">
+            <div class="container hero-content">
+                <span class="pre-title">Established 2018</span>
+                <h1>Artisanal Coffee & <br>Seasonal Brunch</h1>
+                <p>Experience the warmth of a boutique London cafe in the heart of Kennington Lane.</p>
+                <div class="hero-actions">
+                    <a href="#reserve" class="btn btn-solid">Book Table</a>
+                    <a href="#menu" class="btn btn-outline">Explore Menu</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container feature-grid">
+            <div class="feature-card">
+                <i class="fas fa-seedling"></i>
+                <h3>Organic Beans</h3>
+                <p>Sustainably sourced from local London roasters.</p>
+            </div>
+            <div class="feature-card">
+                <i class="fas fa-utensils"></i>
+                <h3>Fresh Brunch</h3>
+                <p>Seasonal ingredients prepared fresh every morning.</p>
+            </div>
+            <div class="feature-card">
+                <i class="fas fa-wifi"></i>
+                <h3>Cozy Space</h3>
+                <p>The perfect quiet corner for work or catching up.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Professional Menu Section -->
+    <section id="menu" class="menu-section section">
+        <div class="container">
+            <div class="text-center">
+                <h2 class="section-title">The Menu</h2>
+                <div class="menu-tabs">
+                    <button class="tab-btn active" data-target="breakfast">Breakfast</button>
+                    <button class="tab-btn" data-target="drinks">Drinks</button>
+                </div>
+            </div>
+
+            <div id="breakfast" class="menu-content active">
+                <div class="menu-grid">
+                    <div class="menu-item">
+                        <div class="item-info">
+                            <h4>Smashed Avocado on Sourdough <span>£12.50</span></h4>
+                            <p>Chili flakes, poached eggs, and lemon zest.</p>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-info">
+                            <h4>Classic Full English <span>£14.00</span></h4>
+                            <p>Artisan sausages, bacon, eggs, and vine tomatoes.</p>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-info">
+                            <h4>French Toast & Berries <span>£10.50</span></h4>
+                            <p>Brioche bread with maple syrup and seasonal fruit.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="drinks" class="menu-content">
+                <div class="menu-grid">
+                    <div class="menu-item">
+                        <div class="item-info">
+                            <h4>Flat White <span>£3.60</span></h4>
+                            <p>Double shot with silky micro-foam.</p>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-info">
+                            <h4>Hand-picked Loose Leaf Tea <span>£3.20</span></h4>
+                            <p>Earl Grey, Green, or Peppermint.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Reservation -->
+    <section id="contact" class="contact-section section">
+        <div class="container contact-grid">
+            <div class="contact-details">
+                <h2>Find Us</h2>
+                <p><i class="fas fa-location-dot"></i> 123 Kennington Lane, London, SE11 4PS</p>
+                <p><i class="fas fa-phone"></i> +44 20 7946 0123</p>
+                <p><i class="fas fa-envelope"></i> hello@kenningtonlanecafe.co.uk</p>
+                
+                <div class="opening-hours">
+                    <h4>Opening Hours</h4>
+                    <p>Mon - Fri: 08:00 - 18:00</p>
+                    <p>Sat - Sun: 09:00 - 17:00</p>
+                </div>
+            </div>
+            
+            <div id="reserve" class="reserve-card">
+                <h3>Reserve a Table</h3>
+                <form id="booking-form">
+                    <div class="input-group">
+                        <input type="text" placeholder="Your Name" required>
+                        <input type="email" placeholder="Email Address" required>
+                    </div>
+                    <div class="input-group">
+                        <input type="date" required>
+                        <select required>
+                            <option value="">Guests</option>
+                            <option>1 Person</option>
+                            <option>2 People</option>
+                            <option>3 People</option>
+                            <option>4+ People</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn btn-solid w-100">Confirm Booking</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container text-center">
+            <p>&copy; 2026 Kennington Lane Cafe. All rights reserved.</p>
+            <div class="socials">
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-facebook"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
